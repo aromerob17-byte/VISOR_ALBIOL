@@ -1,9 +1,5 @@
 name: Refrescar TOP 10 de Albiol (gasto acotado)
 on:
-  push:
-    paths:
-      - '.github/workflows/refrescar-albiol.yml'
-      - 'src/refrescar_albiol.js'
   workflow_dispatch:
 permissions:
   contents: write
