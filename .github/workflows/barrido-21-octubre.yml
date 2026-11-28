@@ -1,8 +1,6 @@
 name: Barrido desde 21 octubre — reanudación con paginación corregida
 on:
-  push:
-    paths:
-      - '.github/workflows/barrido-21-octubre.yml'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
