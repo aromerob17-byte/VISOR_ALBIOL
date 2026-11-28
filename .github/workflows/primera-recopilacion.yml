@@ -1,8 +1,6 @@
 name: Primera recopilación real de X (una sola ejecución)
 on:
-  push:
-    paths:
-      - '.github/workflows/primera-recopilacion.yml'
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
